@@ -1,0 +1,9 @@
+
+agno
+google-genai
+python-dotenv
+streamlit
+ddgs
+yfinance
+sqlalchemy
+youtube-transcript-api
